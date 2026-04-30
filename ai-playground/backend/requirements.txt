@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langchain-groq
+pydantic
+pandas
+openpyxl
+python-multipart

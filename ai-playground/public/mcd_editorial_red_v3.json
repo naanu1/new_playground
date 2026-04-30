@@ -1,0 +1,1245 @@
+{
+  "CITY_DATA": {
+    "Los Angeles": {
+      "city": "Los Angeles, CA",
+      "region": "California · West Coast",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 82,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 78
+        },
+        {
+          "brand": "Category",
+          "val": 71
+        }
+      ],
+      "pos": 70,
+      "mix": 18,
+      "neg": 12,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "LA's flavor-forward culture drives the nation's highest anticipation. Mango Pineapple and Strawberry Watermelon dominate the conversation. Price is a non-issue — consumers benchmark against Verve and Blue Bottle.",
+      "topics": [
+        {
+          "n": "Flavor anticipation",
+          "p": 52
+        },
+        {
+          "n": "Social sharing intent",
+          "p": 24
+        },
+        {
+          "n": "CosMc's nostalgia",
+          "p": 14
+        },
+        {
+          "n": "Product availability",
+          "p": 7
+        },
+        {
+          "n": "Price perception",
+          "p": 3
+        }
+      ]
+    },
+    "Houston": {
+      "city": "Houston, TX",
+      "region": "Texas · South Central",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 78,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 71
+        },
+        {
+          "brand": "Category",
+          "val": 65
+        }
+      ],
+      "pos": 65,
+      "mix": 20,
+      "neg": 15,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "Houston's multicultural palate — Hispanic and African-American audiences — fuels tropical flavor enthusiasm. QSR visit frequency is 4.1x/week, creating exceptional trial-conversion runway.",
+      "topics": [
+        {
+          "n": "Flavor enthusiasm",
+          "p": 43
+        },
+        {
+          "n": "Value perception",
+          "p": 22
+        },
+        {
+          "n": "Drive-thru intent",
+          "p": 18
+        },
+        {
+          "n": "Tropical flavors",
+          "p": 12
+        },
+        {
+          "n": "Competitor pricing",
+          "p": 5
+        }
+      ]
+    },
+    "Atlanta": {
+      "city": "Atlanta, GA",
+      "region": "Georgia · Southeast",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 76,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 72
+        },
+        {
+          "brand": "Category",
+          "val": 68
+        }
+      ],
+      "pos": 62,
+      "mix": 22,
+      "neg": 16,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "Atlanta is a cultural launch amplifier — 37% of conversations include explicit sharing intent, 2.4x the national rate. Sweet tea heritage creates instant product-fit narrative.",
+      "topics": [
+        {
+          "n": "Sharing intent",
+          "p": 37
+        },
+        {
+          "n": "Sweet tea parallel",
+          "p": 29
+        },
+        {
+          "n": "Flavor discovery",
+          "p": 19
+        },
+        {
+          "n": "Brand enthusiasm",
+          "p": 10
+        },
+        {
+          "n": "Price comparison",
+          "p": 5
+        }
+      ]
+    },
+    "New York": {
+      "city": "New York, NY",
+      "region": "New York · Northeast",
+      "color": "#b01e13",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 61,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 55
+        },
+        {
+          "brand": "Category",
+          "val": 58
+        }
+      ],
+      "pos": 48,
+      "mix": 21,
+      "neg": 31,
+      "risk": "At-Risk",
+      "riskCls": "high",
+      "insight": "New York is a price-sensitive market. Starbucks and Dutch Bros penetration sets a high benchmark. Skepticism clusters around value vs. café pricing — the #1 barrier to trial.",
+      "topics": [
+        {
+          "n": "Price vs. value",
+          "p": 38
+        },
+        {
+          "n": "Café comparison",
+          "p": 28
+        },
+        {
+          "n": "Availability doubt",
+          "p": 18
+        },
+        {
+          "n": "Quality concern",
+          "p": 10
+        },
+        {
+          "n": "Brand fatigue",
+          "p": 6
+        }
+      ]
+    },
+    "Boston": {
+      "city": "Boston, MA",
+      "region": "Massachusetts · Northeast",
+      "color": "#991b1b",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 44,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 42
+        },
+        {
+          "brand": "Category",
+          "val": 58
+        }
+      ],
+      "pos": 38,
+      "mix": 20,
+      "neg": 42,
+      "risk": "At-Risk",
+      "riskCls": "high",
+      "insight": "Boston leads national skepticism at 42% negative — driven by Starbucks loyalty and price anchoring. A value-vs-café frame is essential here before any flavor-forward messaging.",
+      "topics": [
+        {
+          "n": "Price skepticism",
+          "p": 41
+        },
+        {
+          "n": "Starbucks loyalty",
+          "p": 30
+        },
+        {
+          "n": "Availability doubt",
+          "p": 15
+        },
+        {
+          "n": "Quality concerns",
+          "p": 9
+        },
+        {
+          "n": "Brand perception",
+          "p": 5
+        }
+      ]
+    },
+    "Chicago": {
+      "city": "Chicago, IL",
+      "region": "Illinois · Midwest",
+      "color": "#b8880a",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 66,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 60
+        },
+        {
+          "brand": "Category",
+          "val": 61
+        }
+      ],
+      "pos": 54,
+      "mix": 22,
+      "neg": 24,
+      "risk": "Moderate",
+      "riskCls": "",
+      "insight": "Chicago shows mixed sentiment driven by competitive comparison. Consumers are enthusiastic about Refreshers but price-conscious in affluent North Side neighborhoods.",
+      "topics": [
+        {
+          "n": "Competitive comparison",
+          "p": 33
+        },
+        {
+          "n": "Flavor curiosity",
+          "p": 28
+        },
+        {
+          "n": "Price sensitivity",
+          "p": 22
+        },
+        {
+          "n": "Availability",
+          "p": 12
+        },
+        {
+          "n": "Brand trust",
+          "p": 5
+        }
+      ]
+    },
+    "Denver": {
+      "city": "Denver, CO",
+      "region": "Colorado · Mountain West",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 75,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 70
+        },
+        {
+          "brand": "Category",
+          "val": 73
+        }
+      ],
+      "pos": 64,
+      "mix": 22,
+      "neg": 14,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "Denver's health-conscious, outdoors-oriented consumers respond strongly to fruit-forward beverages. Active lifestyle positioning resonates — Refreshers slots in as a post-activity reward.",
+      "topics": [
+        {
+          "n": "Flavor curiosity",
+          "p": 40
+        },
+        {
+          "n": "Lifestyle fit",
+          "p": 28
+        },
+        {
+          "n": "Natural ingredients",
+          "p": 18
+        },
+        {
+          "n": "Value perception",
+          "p": 9
+        },
+        {
+          "n": "Availability",
+          "p": 5
+        }
+      ]
+    },
+    "Nashville": {
+      "city": "Nashville, TN",
+      "region": "Tennessee · Southeast",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 73,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 68
+        },
+        {
+          "brand": "Category",
+          "val": 71
+        }
+      ],
+      "pos": 62,
+      "mix": 22,
+      "neg": 16,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "Nashville's booming hospitality and tourism culture makes it an ideal launch city. Tourists and locals alike engage with food and beverage trends — and social sharing is exceptionally high.",
+      "topics": [
+        {
+          "n": "Flavor anticipation",
+          "p": 38
+        },
+        {
+          "n": "Tourism opportunity",
+          "p": 25
+        },
+        {
+          "n": "Social sharing",
+          "p": 22
+        },
+        {
+          "n": "Value perception",
+          "p": 10
+        },
+        {
+          "n": "Availability",
+          "p": 5
+        }
+      ]
+    },
+    "Seattle": {
+      "city": "Seattle, WA",
+      "region": "Washington · Pacific Northwest",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 71,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 66
+        },
+        {
+          "brand": "Category",
+          "val": 58
+        }
+      ],
+      "pos": 60,
+      "mix": 24,
+      "neg": 16,
+      "risk": "Moderate",
+      "riskCls": "",
+      "insight": "Seattle's premium coffee culture makes it both a challenge and an opportunity. Consumers are sophisticated — but those comparing to Starbucks Refreshers are genuinely curious about McDonald's quality at a lower price.",
+      "topics": [
+        {
+          "n": "Quality curiosity",
+          "p": 34
+        },
+        {
+          "n": "Price advantage",
+          "p": 28
+        },
+        {
+          "n": "Flavor discovery",
+          "p": 22
+        },
+        {
+          "n": "Brand scepticism",
+          "p": 10
+        },
+        {
+          "n": "Starbucks switch",
+          "p": 6
+        }
+      ]
+    },
+    "Dallas": {
+      "city": "Dallas, TX",
+      "region": "Texas · South Central",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 73,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 68
+        },
+        {
+          "brand": "Category",
+          "val": 65
+        }
+      ],
+      "pos": 63,
+      "mix": 21,
+      "neg": 16,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "Dallas mirrors Houston's enthusiasm with strong flavor pull. The affluent North Dallas suburbs add a premium perception dynamic — consumers here are less price-sensitive than the national average.",
+      "topics": [
+        {
+          "n": "Flavor anticipation",
+          "p": 42
+        },
+        {
+          "n": "Premium perception",
+          "p": 24
+        },
+        {
+          "n": "Drive-thru intent",
+          "p": 18
+        },
+        {
+          "n": "CosMc's recall",
+          "p": 10
+        },
+        {
+          "n": "Availability",
+          "p": 6
+        }
+      ]
+    },
+    "San Antonio": {
+      "city": "San Antonio, TX",
+      "region": "Texas · South Central",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 76,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 72
+        },
+        {
+          "brand": "Category",
+          "val": 64
+        }
+      ],
+      "pos": 66,
+      "mix": 20,
+      "neg": 14,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "San Antonio's deeply Hispanic consumer base mirrors Houston in tropical flavor enthusiasm. Military community presence adds a practical value-seeking dynamic.",
+      "topics": [
+        {
+          "n": "Tropical flavors",
+          "p": 44
+        },
+        {
+          "n": "Value perception",
+          "p": 26
+        },
+        {
+          "n": "Drive-thru intent",
+          "p": 16
+        },
+        {
+          "n": "Community buzz",
+          "p": 9
+        },
+        {
+          "n": "Availability",
+          "p": 5
+        }
+      ]
+    },
+    "Phoenix": {
+      "city": "Phoenix, AZ",
+      "region": "Arizona · Southwest",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 70,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 65
+        },
+        {
+          "brand": "Category",
+          "val": 66
+        }
+      ],
+      "pos": 60,
+      "mix": 22,
+      "neg": 18,
+      "risk": "Moderate",
+      "riskCls": "",
+      "insight": "Phoenix's extreme heat makes cold specialty beverages a clear winner. Refreshers lands as a practical, affordable option vs. Dutch Bros and Starbucks drive-throughs that dominate the market.",
+      "topics": [
+        {
+          "n": "Cooling beverage need",
+          "p": 38
+        },
+        {
+          "n": "Price advantage",
+          "p": 28
+        },
+        {
+          "n": "Flavor range",
+          "p": 20
+        },
+        {
+          "n": "Drive-thru focus",
+          "p": 10
+        },
+        {
+          "n": "Competitor switching",
+          "p": 4
+        }
+      ]
+    },
+    "Jacksonville": {
+      "city": "Jacksonville, FL",
+      "region": "Florida · Southeast",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 72,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 67
+        },
+        {
+          "brand": "Category",
+          "val": 70
+        }
+      ],
+      "pos": 62,
+      "mix": 23,
+      "neg": 15,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "Jacksonville benefits from Florida's year-round demand for cold beverages. Military community and young families dominate — value perception is highly positive here.",
+      "topics": [
+        {
+          "n": "Flavor enthusiasm",
+          "p": 40
+        },
+        {
+          "n": "Value perception",
+          "p": 28
+        },
+        {
+          "n": "Year-round demand",
+          "p": 18
+        },
+        {
+          "n": "Family occasion",
+          "p": 10
+        },
+        {
+          "n": "Availability",
+          "p": 4
+        }
+      ]
+    }
+  },
+  "stateVals": {
+    "Alabama": 70,
+    "Alaska": 66,
+    "Arizona": 66,
+    "Arkansas": 68,
+    "California": 71,
+    "Colorado": 73,
+    "Connecticut": 56,
+    "Delaware": 62,
+    "District of Columbia": 60,
+    "Florida": 70,
+    "Georgia": 74,
+    "Idaho": 71,
+    "Illinois": 61,
+    "Indiana": 64,
+    "Iowa": 67,
+    "Kansas": 63,
+    "Kentucky": 69,
+    "Louisiana": 70,
+    "Maine": 61,
+    "Maryland": 60,
+    "Massachusetts": 57,
+    "Michigan": 60,
+    "Minnesota": 67,
+    "Mississippi": 71,
+    "Missouri": 62,
+    "Montana": 72,
+    "Nebraska": 64,
+    "Nevada": 65,
+    "New Hampshire": 60,
+    "New Jersey": 58,
+    "New Mexico": 65,
+    "New York": 59,
+    "North Carolina": 68,
+    "North Dakota": 63,
+    "Ohio": 63,
+    "Oklahoma": 66,
+    "Oregon": 70,
+    "Pennsylvania": 62,
+    "Rhode Island": 57,
+    "South Carolina": 72,
+    "South Dakota": 65,
+    "Tennessee": 71,
+    "Texas": 65,
+    "Utah": 74,
+    "Vermont": 59,
+    "Virginia": 65,
+    "Washington": 69,
+    "West Virginia": 66,
+    "Wisconsin": 66,
+    "Wyoming": 70
+  },
+  "stateRegion": {
+    "California": "West Coast",
+    "Texas": "South Central",
+    "New York": "Northeast",
+    "Florida": "Southeast",
+    "Washington": "Pacific Northwest",
+    "Georgia": "Southeast",
+    "Illinois": "Midwest",
+    "Massachusetts": "Northeast",
+    "Tennessee": "Southeast",
+    "Colorado": "Mountain West",
+    "Oregon": "Pacific Northwest",
+    "Arizona": "Southwest",
+    "Nevada": "Southwest"
+  },
+  "ZIP_DATA": [
+    {
+      "key": "Los Angeles",
+      "zip": "90001",
+      "lat": 34.05,
+      "lng": -118.24,
+      "sent": "Positive",
+      "vol": 38
+    },
+    {
+      "key": "New York",
+      "zip": "10001",
+      "lat": 40.75,
+      "lng": -74.0,
+      "sent": "Mixed",
+      "vol": 32
+    },
+    {
+      "key": "Houston",
+      "zip": "77001",
+      "lat": 29.75,
+      "lng": -95.36,
+      "sent": "Positive",
+      "vol": 29
+    },
+    {
+      "key": "Chicago",
+      "zip": "60601",
+      "lat": 41.88,
+      "lng": -87.63,
+      "sent": "Mixed",
+      "vol": 26
+    },
+    {
+      "key": "Phoenix",
+      "zip": "85001",
+      "lat": 33.44,
+      "lng": -112.07,
+      "sent": "Positive",
+      "vol": 24
+    },
+    {
+      "key": "San Antonio",
+      "zip": "78201",
+      "lat": 29.42,
+      "lng": -98.49,
+      "sent": "Positive",
+      "vol": 21
+    },
+    {
+      "key": "Dallas",
+      "zip": "75201",
+      "lat": 32.79,
+      "lng": -96.8,
+      "sent": "Positive",
+      "vol": 19
+    },
+    {
+      "key": "Jacksonville",
+      "zip": "32201",
+      "lat": 30.33,
+      "lng": -81.66,
+      "sent": "Positive",
+      "vol": 16
+    },
+    {
+      "key": "Seattle",
+      "zip": "98101",
+      "lat": 47.61,
+      "lng": -122.33,
+      "sent": "Positive",
+      "vol": 16
+    },
+    {
+      "key": "Denver",
+      "zip": "80201",
+      "lat": 39.74,
+      "lng": -104.98,
+      "sent": "Positive",
+      "vol": 15
+    },
+    {
+      "key": "Nashville",
+      "zip": "37201",
+      "lat": 36.17,
+      "lng": -86.78,
+      "sent": "Positive",
+      "vol": 14
+    },
+    {
+      "key": "Atlanta",
+      "zip": "30301",
+      "lat": 33.75,
+      "lng": -84.39,
+      "sent": "Positive",
+      "vol": 13
+    },
+    {
+      "key": "Boston",
+      "zip": "02101",
+      "lat": 42.36,
+      "lng": -71.06,
+      "sent": "Negative",
+      "vol": 8
+    }
+  ],
+  "SENTS": [
+    {
+      "brand": "Refreshers",
+      "score": 62,
+      "color": "#DA291C",
+      "sub": "Overall Sentiment",
+      "modal": "national",
+      "pos": 68,
+      "neg": 24
+    },
+    {
+      "brand": "CosMc's Legacy",
+      "score": 71,
+      "color": "#6366f1",
+      "sub": "Historical Benchmark",
+      "modal": "cosmcs",
+      "pos": 80,
+      "neg": 12
+    },
+    {
+      "brand": "Starbucks Refresh",
+      "score": 58,
+      "color": "#16a34a",
+      "sub": "Competitive Benchmark",
+      "modal": "starbucks",
+      "pos": 58,
+      "neg": 28
+    }
+  ],
+  "SIGS": [
+    {
+      "city": "Los Angeles, CA",
+      "zip": "90001",
+      "pct": 82,
+      "key": "Los Angeles",
+      "blur": false
+    },
+    {
+      "city": "Houston, TX",
+      "zip": "77001",
+      "pct": 78,
+      "key": "Houston",
+      "blur": false
+    },
+    {
+      "city": "Atlanta, GA",
+      "zip": "30301",
+      "pct": 76,
+      "key": "Atlanta",
+      "blur": false
+    },
+    {
+      "city": "Denver, CO",
+      "zip": "80201",
+      "pct": 75,
+      "key": "Denver",
+      "blur": true
+    },
+    {
+      "city": "Nashville, TN",
+      "zip": "37201",
+      "pct": 73,
+      "key": "Nashville",
+      "blur": true
+    },
+    {
+      "city": "Seattle, WA",
+      "zip": "98101",
+      "pct": 71,
+      "key": "Seattle",
+      "blur": true
+    },
+    {
+      "city": "Phoenix, AZ",
+      "zip": "85001",
+      "pct": 70,
+      "key": "Phoenix",
+      "blur": true
+    },
+    {
+      "city": "Chicago, IL",
+      "zip": "60601",
+      "pct": 66,
+      "key": "Chicago",
+      "blur": true
+    },
+    {
+      "city": "New York, NY",
+      "zip": "10001",
+      "pct": 61,
+      "key": "New York",
+      "blur": true
+    },
+    {
+      "city": "Boston, MA",
+      "zip": "02101",
+      "pct": 44,
+      "key": "Boston",
+      "blur": true
+    }
+  ],
+  "KPI_CARDS": {
+    "national": {
+      "city": "USA National",
+      "region": "All Markets · Jan–Apr 2026",
+      "color": "#DA291C",
+      "scores": [
+        {
+          "brand": "Refreshers",
+          "val": 62,
+          "active": true
+        },
+        {
+          "brand": "CosMc's",
+          "val": 71
+        },
+        {
+          "brand": "Starbucks",
+          "val": 58
+        }
+      ],
+      "pos": 68,
+      "mix": 8,
+      "neg": 24,
+      "risk": "Moderate",
+      "riskCls": "",
+      "insight": "68% positive anticipation nationally — 14pts above the QSR beverage launch benchmark of 54%. Flavor excitement and CosMc's halo are the twin engines. Northeast price anxiety is the primary risk.",
+      "topics": [
+        {
+          "n": "Anticipation",
+          "p": 38
+        },
+        {
+          "n": "Flavor curiosity",
+          "p": 24
+        },
+        {
+          "n": "Competitor comparison",
+          "p": 16
+        },
+        {
+          "n": "Price concern",
+          "p": 12
+        },
+        {
+          "n": "Quality",
+          "p": 7
+        },
+        {
+          "n": "Availability",
+          "p": 3
+        }
+      ]
+    },
+    "cosmcs": {
+      "city": "CosMc's Legacy",
+      "region": "Historical Benchmark · Closed 2025",
+      "color": "#6366f1",
+      "scores": [
+        {
+          "brand": "CosMc's",
+          "val": 71,
+          "active": true
+        },
+        {
+          "brand": "Refreshers",
+          "val": 62
+        },
+        {
+          "brand": "Starbucks",
+          "val": 58
+        }
+      ],
+      "pos": 80,
+      "mix": 8,
+      "neg": 12,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "CosMc's closed with the highest McDonald's beverage sentiment ever. 63% of consumers use 'finally' language about Refreshers — demand was held, not lost. The halo is real.",
+      "topics": [
+        {
+          "n": "Flavor variety",
+          "p": 44
+        },
+        {
+          "n": "Price permission",
+          "p": 22
+        },
+        {
+          "n": "Nostalgia",
+          "p": 18
+        },
+        {
+          "n": "Accessibility",
+          "p": 10
+        },
+        {
+          "n": "Quality recall",
+          "p": 6
+        }
+      ]
+    },
+    "starbucks": {
+      "city": "Starbucks Refresh",
+      "region": "Competitive Benchmark · Category",
+      "color": "#16a34a",
+      "scores": [
+        {
+          "brand": "Starbucks",
+          "val": 58,
+          "active": true
+        },
+        {
+          "brand": "Refreshers",
+          "val": 62
+        },
+        {
+          "brand": "Dutch Bros",
+          "val": 65
+        }
+      ],
+      "pos": 52,
+      "mix": 20,
+      "neg": 28,
+      "risk": "At-Risk",
+      "riskCls": "high",
+      "insight": "Starbucks Refreshers scores below McDonald's. Inconsistency (41% of negatives) and price inflation (28%) are the main drivers — both are exploitable gaps for the Refreshers launch.",
+      "topics": [
+        {
+          "n": "Inconsistency",
+          "p": 41
+        },
+        {
+          "n": "Price inflation",
+          "p": 28
+        },
+        {
+          "n": "Flavor satisfaction",
+          "p": 18
+        },
+        {
+          "n": "Service issues",
+          "p": 9
+        },
+        {
+          "n": "Availability",
+          "p": 4
+        }
+      ]
+    },
+    "kpi-ant": {
+      "city": "68% Anticipation Rate",
+      "region": "National KPI · Pre-Launch Signal",
+      "color": "#16a34a",
+      "scores": [
+        {
+          "brand": "Target",
+          "val": 68,
+          "active": true
+        },
+        {
+          "brand": "QSR Avg",
+          "val": 54
+        },
+        {
+          "brand": "Best-in-class",
+          "val": 71
+        }
+      ],
+      "pos": 68,
+      "mix": 8,
+      "neg": 24,
+      "risk": "Strong",
+      "riskCls": "strong",
+      "insight": "14 points above the QSR benchmark. Flavor-specific conversations (mentioning Mango Pineapple, Strawberry Watermelon by name) show 2.3x higher purchase intent than generic brand conversations.",
+      "topics": [
+        {
+          "n": "Flavor-led intent",
+          "p": 52
+        },
+        {
+          "n": "Southern markets",
+          "p": 22
+        },
+        {
+          "n": "Social amplification",
+          "p": 14
+        },
+        {
+          "n": "CosMc's alumni",
+          "p": 8
+        },
+        {
+          "n": "Price confident",
+          "p": 4
+        }
+      ]
+    },
+    "kpi-vol": {
+      "city": "1,000 Conversations",
+      "region": "Dataset · Jan–Apr 2026 · Cross-Platform",
+      "color": "#27251F",
+      "scores": [
+        {
+          "brand": "Reddit",
+          "val": 38,
+          "active": true
+        },
+        {
+          "brand": "TikTok",
+          "val": 23
+        },
+        {
+          "brand": "Twitter/X",
+          "val": 20
+        }
+      ],
+      "pos": 61,
+      "mix": 20,
+      "neg": 19,
+      "risk": "Moderate",
+      "riskCls": "",
+      "insight": "Reddit and TikTok drive 61% of volume — the most engaged early adopters. News comment sections represent only 19% but account for 41% of the price skepticism signal.",
+      "topics": [
+        {
+          "n": "Reddit r/McDonalds",
+          "p": 38
+        },
+        {
+          "n": "TikTok comments",
+          "p": 23
+        },
+        {
+          "n": "Twitter/X",
+          "p": 20
+        },
+        {
+          "n": "News comments",
+          "p": 12
+        },
+        {
+          "n": "Google Reviews",
+          "p": 7
+        }
+      ]
+    },
+    "kpi-skep": {
+      "city": "24% Skepticism Rate",
+      "region": "Concern Signal · Price & Availability",
+      "color": "#d97706",
+      "scores": [
+        {
+          "brand": "Price concern",
+          "val": 38,
+          "active": true
+        },
+        {
+          "brand": "Availability",
+          "val": 31
+        },
+        {
+          "brand": "Quality doubt",
+          "val": 19
+        }
+      ],
+      "pos": 38,
+      "mix": 31,
+      "neg": 31,
+      "risk": "At-Risk",
+      "riskCls": "high",
+      "insight": "Price concern clusters in Northeast metros (MA, CT, NJ, NY). Availability uncertainty — 'my McDonald's probably won't have it' — is the conversion killer. Both are solvable with clear launch communications.",
+      "topics": [
+        {
+          "n": "Price vs. café",
+          "p": 38
+        },
+        {
+          "n": "Availability doubt",
+          "p": 31
+        },
+        {
+          "n": "Quality vs CosMc's",
+          "p": 19
+        },
+        {
+          "n": "Franchise variation",
+          "p": 8
+        },
+        {
+          "n": "Menu complexity",
+          "p": 4
+        }
+      ]
+    }
+  },
+  "mapState": {},
+  "THEME_DATA": {
+    "labels": [
+      "Anticipation",
+      "Flavor",
+      "Comparison",
+      "Price",
+      "Quality",
+      "Availability"
+    ],
+    "vals": [
+      38,
+      24,
+      16,
+      12,
+      7,
+      3
+    ]
+  },
+  "BAR_DATA": {
+    "labels": [
+      "LA",
+      "HOU",
+      "ATL",
+      "DEN",
+      "NSH",
+      "SEA",
+      "PHX",
+      "CHI"
+    ],
+    "vals": [
+      82,
+      78,
+      76,
+      75,
+      73,
+      71,
+      70,
+      66
+    ]
+  },
+  "C1": [
+    "#DA291C",
+    "#FFC72C",
+    "#27251F",
+    "#d97706",
+    "#16a34a",
+    "#6366f1"
+  ]
+}
