@@ -1,11 +1,11 @@
 {
   "chats": [
     {
-      "id": "bjbdlxoj",
-      "title": "New chat 2",
+      "id": "jn9s9zei",
+      "title": "New chat 1",
       "messages": [
         {
-          "id": "pmljs1jz",
+          "id": "e2sdkow5",
           "role": "assistant",
           "text": "New chat ready. Type @dashboard to choose the US Map Template, or just ask me anything about PR and digital media analytics."
         }
@@ -21,14 +21,14 @@
           "text": "Welcome to the PR and digital media playground. Type @dashboard to render the US Map Template with your CSV/XLSX file."
         },
         {
-          "id": "x0s8qbr6",
+          "id": "7xw62wyk",
           "role": "user",
           "text": "@dashboard US Map Template"
         },
         {
-          "id": "a4xeb74k",
+          "id": "9c2gak2m",
           "role": "assistant",
-          "text": "Dashboard created from mcd.xlsx is now ready!",
+          "text": "Dashboard created from McD_Refreshers_with_City.xlsx is now ready!",
           "loading": true
         }
       ]
